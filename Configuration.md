@@ -1,4 +1,4 @@
-#Filter Configuration
+#HttpModule Configuration
 
 **BugGuardian.WebForms** provides two different HttpModules to automatically intercept unhandled exception:
 
