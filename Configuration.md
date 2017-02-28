@@ -15,7 +15,7 @@ Of course, if you want the unhandled exception to be reported like a Task work i
 
 The final *modules* subsection of the *system.webServer* section of your *web.config* file will probably look like this:
 
-```
+```Xml
 <system.webServer>
     [...]
     <modules>
@@ -32,8 +32,7 @@ The final *modules* subsection of the *system.webServer* section of your *web.co
 To assign the settings using the configuration file, just edit the Web.config.
 
 Add this line in the _configSections_ section:
-```CSharp
-
+```Xml
 <configSections>
     [...]
     <section name="BugGuardianConfiguration" type="DBTek.BugGuardian.Config.BugGuardianConfiguration, DBTek.BugGuardian.Standard" restartOnExternalChanges="false" requirePermission="false" />
@@ -42,7 +41,7 @@ Add this line in the _configSections_ section:
 ```
 
 Then, add this block anywhere in the config file:
-```CSharp
+```Xml
 <BugGuardianConfiguration>
     <BugGuardianSettings>
         <add key="Url" value="https://XXXXX.visualstudio.com" />
