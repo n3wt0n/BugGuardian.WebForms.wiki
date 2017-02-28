@@ -5,7 +5,7 @@ Add this line in the _configSections_ section:
 ```Xml
 <configSections>
     [...]
-    <section name="BugGuardianConfiguration" type="DBTek.BugGuardian.Config.BugGuardianConfiguration, DBTek.BugGuardian.Standard" restartOnExternalChanges="false" requirePermission="false" />
+    <section name="BugGuardianConfiguration" type="DBTek.BugGuardian.WebForms.Config.BugGuardianConfiguration, DBTek.BugGuardian.WebForms" restartOnExternalChanges="false" requirePermission="false" />
     [...]
 </configSections>
 ```
