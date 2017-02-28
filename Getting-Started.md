@@ -13,5 +13,5 @@ To know more about *BugGuardian* take a look at [its documentation](https://gith
 + BugGuardianBugModule: it reports the unhandled exception as Bug to *VSTS*/*TFS*
 + BugGuardianTaskModule: it reports the unhandled exception as Task to *VSTS*/*TFS*
 
-See the [[Configuration]] page to know more about them
+See the [[Configuration]] page to know more about them.  
 See the [[Parameters Configuration]] page to know how to store the needed configuration parameters in the Web.config file
