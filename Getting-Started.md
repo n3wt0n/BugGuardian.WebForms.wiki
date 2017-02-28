@@ -1,5 +1,5 @@
 # Getting Started
-**BugGuardian.WebForms** is the officiale *BugGuardian* extension for integrating it into your Asp.net WebForms web application.
+**BugGuardian.WebForms** is the officiale *BugGuardian* extension for integrating it into your ASP.NET WebForms web application.
 
 **BugGuardian** is a library written in C#, targeting NetStandard 1.1, and it supports any application using .Net Framework 4.5 and above as well ass UWP apps (Windows 10) and .Net Core.
 
