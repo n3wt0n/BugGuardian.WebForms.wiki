@@ -2,8 +2,8 @@
 
 **BugGuardian.WebForms** provides two different HttpModules to automatically intercept unhandled exception:
 
-+ BugGuardianBugModule: it reports the unhandled exception as Bug to *VSTS*/*TFS*
-+ BugGuardianTaskModule: it reports the unhandled exception as Task to *VSTS*/*TFS*
++ BugGuardianBugModule: it reports the unhandled exception as Bug
++ BugGuardianTaskModule: it reports the unhandled exception as Task
 
 All you have to do to use a module is to add the following line to your **web.config** file within the **modules** subsection of the **system.webServer** section:
 
