@@ -14,9 +14,9 @@ Then, add this block anywhere in the config file:
 ```Xml
 <BugGuardianConfiguration>
     <BugGuardianSettings>
-        <add key="Url" value="https://XXXXX.visualstudio.com" />
-        <add key="Username" value="USER_NAME" />
-        <add key="Password" value="PASSWORD" />
+        <add key="Url" value="https://dev.azure.com" />
+        <add key="Username" value="USERNAME_OR_PAT" />
+        <add key="Password" value="PASSWORD_OR_PAT" />
         <!-- Organization or Team collection name -->
         <add key="CollectionName" value="COLLECTION_OR_ORGANIZATION_NAME" />
         <add key="ProjectName" value="PROJECT_NAME" />
@@ -34,12 +34,17 @@ These are the parameters format and meaning.
 
 **Username**: 
 
-- for Azure DevOps, you need to enable the Alternate Credentials and put here the username
+- for Azure DevOps, you need to:
+  - enable the Alternate Credentials and put here the username, or
+  - create a Personal Access token and use its value here
 - for Azure DevOps Server and TFS just use a "normal" username. 
 
 In both cases, the user must have the permission to create work items on the project you want to interact with
 
-**Password**: the password for the user you want to use
+**Password**:
+ 
+- the password for the user you want to use, or
+- the value of the Personal Access Token
 
 **CollectionName**: 
 
